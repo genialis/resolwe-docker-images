@@ -7,6 +7,15 @@ This project adheres to `Semantic Versioning <http://semver.org/>`_.
 
 
 ==========
+2026-12-21
+==========
+
+Added
+-----
+- Add MACS3 (3.1.0) to ``resolwebio/common:5.2.0`` Docker image
+
+
+==========
 2025-09-17
 ==========
 
