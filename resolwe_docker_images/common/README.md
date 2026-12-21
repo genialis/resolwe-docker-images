@@ -17,6 +17,7 @@ Included tools:
 * deepTools (3.5.0)
 * FastQC (v0.12.1)
 * HISAT2 (2.2.1)
+* MACS3 (3.1.0)
 * MultiQC (1.25.1)
 * QoRTs (1.3.0)
 * Samtools (1.18)
